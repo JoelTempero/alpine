@@ -30,11 +30,11 @@ export default function Header() {
     >
       <div className="max-w-[1400px] mx-auto px-6 lg:px-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 no-underline">
-          <svg viewBox="0 0 48 48" fill="none" className="w-10 h-10">
-            <path d="M24 4L4 24L24 44L44 24L24 4Z" fill="#4a7c8a" opacity="0.3" />
-            <path d="M24 8L8 24L24 40L40 24L24 8Z" fill="#1a2f23" />
-            <path d="M24 16L16 24L24 32L32 24L24 16Z" fill="#4a7c8a" />
-          </svg>
+          <img
+            src="https://alpinepresbytery.org/wp-content/uploads/2021/01/cropped-alpine-logo2a-300x296.png"
+            alt="Alpine Presbytery Logo"
+            className="w-10 h-10 object-contain"
+          />
           <span className="font-[var(--font-display)] text-xl font-medium text-alpine tracking-tight">
             Alpine Presbytery
           </span>

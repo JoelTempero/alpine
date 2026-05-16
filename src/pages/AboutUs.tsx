@@ -10,7 +10,7 @@ export default function AboutUs() {
       <PageHero
         title="About Us"
         subtitle="Part of the Presbyterian Church of Aotearoa New Zealand"
-        image="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=80"
+        image="https://alpinepresbytery.org/wp-content/uploads/2021/02/shutterstock_741254695-1024x680.jpg"
       />
 
       <Section>
@@ -62,7 +62,7 @@ export default function AboutUs() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <AnimatedElement>
             <img
-              src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+              src="https://alpinepresbytery.org/wp-content/uploads/2021/02/shutterstock_762430138-1024x575.jpg"
               alt="Braided river in the Canterbury plains"
               className="w-full h-[400px] object-cover rounded-3xl shadow-lg"
             />

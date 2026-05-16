@@ -33,7 +33,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="relative z-10 max-w-[900px] px-6 lg:px-16 py-32">
+        <div className="relative z-10 max-w-[1400px] mx-auto px-6 lg:px-16 py-32">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -100,7 +100,7 @@ export default function Home() {
           <AnimatedElement>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80"
+                src="https://alpinepresbytery.org/wp-content/uploads/2021/02/shutterstock_741254695-1024x680.jpg"
                 alt="New Zealand Alpine Landscape"
                 className="w-full h-[500px] lg:h-[600px] object-cover rounded-3xl shadow-[0_30px_80px_rgba(0,0,0,0.12)]"
               />
@@ -229,7 +229,7 @@ export default function Home() {
 
       {/* Activities Section */}
       <section className="py-20 lg:py-28 px-6 lg:px-16 bg-gradient-to-br from-cream to-white">
-        <div className="max-w-[1200px] mx-auto">
+        <div className="max-w-[1400px] mx-auto">
           <AnimatedElement className="text-center mb-16">
             <p className="text-sm font-semibold tracking-[0.15em] uppercase text-river mb-3">
               What We Do
